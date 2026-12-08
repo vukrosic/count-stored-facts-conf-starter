@@ -1,0 +1,12 @@
+python3 kb.py --layers 2 --batch 128 --lr 0.05 --task count --cmax 4 --N 256 --steps 400 --tag count_plain
+python3 kb.py --layers 2 --batch 128 --lr 0.05 --task count --cmax 4 --N 256 --steps 400 --wd 0.6 --wdall 1 --tag count_wd
+python3 kb.py --layers 2 --batch 128 --lr 0.05 --task count --cmax 4 --N 256 --steps 400 --wd 0.6 --wdall 1 --tie 1 --tag count_tiewd
+python3 kb.py --layers 2 --batch 128 --lr 0.05 --task cmp --N 256 --steps 400 --tag cmp_plain
+python3 kb.py --layers 2 --batch 128 --lr 0.05 --task cmp --N 256 --steps 400 --wd 0.6 --wdall 1 --tag cmp_wd
+python3 kb.py --layers 2 --batch 128 --lr 0.05 --task cmp --N 256 --steps 400 --wd 0.6 --wdall 1 --tie 1 --tag cmp_tiewd
+python3 kb.py --layers 2 --batch 128 --lr 0.05 --task add --N 256 --steps 400 --tag add_plain
+python3 kb.py --layers 2 --batch 128 --lr 0.05 --task add --N 256 --steps 400 --wd 0.6 --wdall 1 --tag add_wd
+python3 kb.py --layers 2 --batch 128 --lr 0.05 --task add --N 256 --steps 400 --wd 0.6 --wdall 1 --tie 1 --tag add_tiewd
+python3 kb.py --layers 2 --batch 128 --lr 0.05 --task mc --N 256 --batch 64 --steps 350 --tag mc_plain
+python3 kb.py --layers 2 --batch 128 --lr 0.05 --task mc --N 256 --batch 64 --steps 350 --wd 0.6 --wdall 1 --tag mc_wd
+python3 kb.py --layers 2 --batch 128 --lr 0.05 --task mc --N 256 --batch 64 --steps 350 --wd 0.6 --wdall 1 --tie 1 --tag mc_tiewd
